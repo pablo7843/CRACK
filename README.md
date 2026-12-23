@@ -1,17 +1,9 @@
+<div align="center">
+<a href="https://pcliment.is-a.dev/"><img src=".github/banner.svg" alt="CRACK: un candado junto a un hash MD5 y una barra que avanza hasta descifrar la contrasena" width="100%"></a>
+</div>
+
 # CRACK — Password Hash Cracker
 
-```
-  +--------------------------------------------------+
-  |   ____  ____      _      ____  _  __            |
-  |  / ___||  _ \    / \    / ___|| |/ /            |
-  | | |    | |_) |  / _ \  | |    | ' /             |
-  | | |___ |  _ <  / ___ \ | |___ | . \             |
-  |  \____||_| \_\/_/   \_\ \____||_|\_\            |
-  |                                                 |
-  |  >>  Password Hash Cracker        v1.0  <<      |
-  |  >>  Dictionary | BruteForce | Stuffing  <<     |
-  +--------------------------------------------------+
-```
 
 > **Educational tool** for learning password hashing, cracking techniques, and credential security.
 > For CTF challenges, cybersecurity courses, and personal learning.
@@ -55,8 +47,8 @@
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOURUSERNAME/crack-pwssd-hashes.git
-cd crack-pwssd-hashes
+git clone https://github.com/pablo7843/CRACK.git
+cd CRACK
 
 # Install dependencies
 pip install -r requirements.txt
@@ -212,9 +204,12 @@ python crack.py --lang en --hash <hash> --algo auto --attack dict
 # Auto-detect from system locale (default)
 python crack.py --hash <hash> --algo auto --attack dict
 
-# Force Spanish via environment variable
-$env:LANG = "es_ES"
-python crack.py
+```
+
+Force a language on Windows PowerShell with an env var:
+
+```powershell
+$env:LANG = "es_ES"; python crack.py
 ```
 
 ---
@@ -254,7 +249,7 @@ For GPU cracking, download [hashcat](https://hashcat.net) and [rockyou.txt](http
 ## Project Structure
 
 ```
-crack-pwssd-hashes/
+CRACK/
 │
 ├── crack.py                  # Main CLI entry point
 ├── generate_hash.py          # Hash generator utility
@@ -305,3 +300,12 @@ This tool is intended **exclusively** for:
 - Understanding password security concepts
 
 **Never use this tool against accounts, systems, or hashes you do not own or have explicit written authorization to test.** Unauthorized access is illegal in most jurisdictions.
+
+---
+
+## 👤 Author
+
+**Pablo Climent**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=00ff41)](https://pcliment.is-a.dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pablo7843)
